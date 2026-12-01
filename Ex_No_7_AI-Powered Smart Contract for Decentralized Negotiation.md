@@ -118,4 +118,7 @@ Inspired by AI-enhanced commerce and eBay-like decentralized auctions.
 
 # RESULT:
 
+<img width="1917" height="1198" alt="Screenshot 2026-11-30 143705" src="https://github.com/user-attachments/assets/8c43a846-c941-481d-9331-51ad8cf84421" />
+
+<img width="1917" height="1198" alt="Screenshot 2026-11-30 143654" src="https://github.com/user-attachments/assets/222630fa-459a-4686-875f-88d1b75b080b" />
 
